@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Open Sans Custom";
+  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/OpenSans-Regular.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Open Sans Custom";
+  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/OpenSans-Semibold.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Open Sans Custom";
+  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/OpenSans-Bold.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Montserrat Custom";
+  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/Montserrat-Medium.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Montserrat Custom";
+  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/Montserrat-Bold.ttf") format("truetype");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 800;
+}
+
+@theme {
+  --font-sans: "Open Sans Custom", "Segoe UI", sans-serif;
+  --font-display: "Montserrat Custom", "Open Sans Custom", sans-serif;
+
+  --color-brand-navy: #0f2f75;
+  --color-brand-navy-2: #173f96;
+  --color-brand-cream: #fff6e8;
+  --color-brand-cream-2: #fef0d5;
+  --color-brand-teal: #16a498;
+  --color-brand-gold: #ffd27d;
+  --color-brand-sky: #cfe1ff;
+  --color-brand-ink: #1b1b1b;
+  --color-brand-orange: #ff6426;
+  --color-brand-green: #20b33b;
+  --color-brand-pink: #ff38d5;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+}
+
+body[data-mobile-menu-open="true"] {
+  overflow: hidden;
+}
+
+img {
+  display: block;
+}

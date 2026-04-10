@@ -1,0 +1,1136 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Eye | Nâng Cung Chân Mày Thấp, Chảy Xệ</title>
+  <meta name="description"
+    content="Landing page Dr. Eye dựng lại từ PDF export, mobile-first, HTML thuần với Vite và Tailwind CSS v4." />
+  <script type="module" src="/src/main.js"></script>
+</head>
+
+<body class="bg-white font-sans text-brand-ink antialiased" data-mobile-menu-open="false">
+  <header id="top" data-site-header data-scrolled="false"
+    class="absolute inset-x-0 top-0 z-[9999] w-full bg-[#fff5e5] data-[scrolled=true]:fixed">
+    <div class="mx-auto max-w-[1550px]">
+      <div class="flex items-center justify-between">
+        <div class="bg-[#052360] px-[25px] py-[16px] max-[1024px]:px-[18px] max-[1024px]:pb-[18px] max-[1024px]:pt-3 max-[767px]:px-[14px] max-[767px]:py-2">
+          <a href="https://dreye.vn/" aria-label="Dr Eye" class="block p-0">
+            <img src="/dreye-logo-header.png" alt="Dr Eye" width="74" height="92"
+              class="inline-block max-h-[80px] w-auto max-w-none object-contain max-[1024px]:h-[50px] max-[1024px]:w-10 max-[1024px]:max-h-none max-[1024px]:object-contain max-[767px]:h-auto max-[767px]:w-5" />
+          </a>
+        </div>
+
+        <div class="flex flex-1 items-center justify-end px-0 min-[1025px]:px-6 min-[1400px]:px-5">
+          <div class="flex w-full items-center justify-end min-[1025px]:flex-col min-[1025px]:items-stretch">
+            <div class="mb-[10px] hidden items-center justify-between border-b border-[#f5dab2] pb-[15px] min-[1025px]:flex">
+              <div class="flex items-center">
+                <ul class="m-0 flex list-none p-0">
+                  <li class="mr-[14px]"><a href="https://dreye.vn/lien-he"
+                      class="font-sans text-[14px] font-semibold text-[#5a5a5b] no-underline">Liên hệ</a></li>
+                </ul>
+              </div>
+              <div class="hidden items-center font-sans text-[12px] font-bold text-[#1b1b1c] min-[1180px]:flex">
+                <p class="mb-0">GIỜ LÀM VIỆC <span class="text-[#eb5f67]">08:00 - 19:00 </span> (Thứ Hai - Chủ Nhật)</p>
+                <div class="ml-[5px]"><span class="text-[#1b1b1c]"> | Hotline: 0899 099 799</span></div>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-end min-[1025px]:justify-between">
+              <nav aria-label="Top Menu" class="hidden min-[1025px]:block">
+                <ul class="m-0 flex list-none items-center p-0">
+                  <li class="group relative">
+                    <a href="#"
+                      class="block whitespace-nowrap px-[10px] py-[10px] font-sans text-[14px] font-bold text-[#1b1b1c] no-underline min-[1025px]:max-[1599px]:px-2 min-[1025px]:max-[1599px]:text-[12px] min-[1025px]:max-[1280px]:text-[10px]">VỀ Dr. Eye<svg
+                        viewBox="0 0 16 16" class="ml-1 inline size-3.5" aria-hidden="true"><path d="M4.25 6.25 8 10l3.75-3.75"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                          stroke-linejoin="round" /></svg></a>
+                    <ul class="invisible absolute left-0 top-full z-30 m-0 min-w-[240px] list-none border-none bg-white p-0 opacity-0 shadow-[0_20px_45px_rgba(15,47,117,0.12)] transition-all group-hover:visible group-hover:opacity-100">
+                      <li><a href="https://dreye.vn/ve-chung-toi" class="block w-full px-3 py-2 font-sans text-[14px] font-bold text-[#1b1b1c] no-underline">Về Chúng Tôi</a></li>
+                      <li><a href="https://dreye.vn/gioi-thieu-ve-bac-si" class="block w-full px-3 py-2 font-sans text-[14px] font-bold text-[#1b1b1c] no-underline">Đội Ngũ Bác Sĩ</a></li>
+                    </ul>
+                  </li>
+                  <li class="group relative">
+                    <a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat"
+                      class="block whitespace-nowrap px-[10px] py-[10px] font-sans text-[14px] font-bold uppercase text-[#1b1b1c] no-underline min-[1025px]:max-[1599px]:px-2 min-[1025px]:max-[1599px]:text-[12px] min-[1025px]:max-[1280px]:text-[10px]">DẤU HIỆU LÃO HÓA VÙNG MẮT<svg
+                        viewBox="0 0 16 16" class="ml-1 inline size-3.5" aria-hidden="true"><path d="M4.25 6.25 8 10l3.75-3.75"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                          stroke-linejoin="round" /></svg></a>
+                  </li>
+                  <li class="group relative">
+                    <a href="#"
+                      class="block whitespace-nowrap px-[10px] py-[10px] font-sans text-[14px] font-bold uppercase text-[#1b1b1c] no-underline min-[1025px]:max-[1599px]:px-2 min-[1025px]:max-[1599px]:text-[12px] min-[1025px]:max-[1280px]:text-[10px]">DỊCH VỤ CHỐNG LÃO HÓA VÙNG MẮT<svg
+                        viewBox="0 0 16 16" class="ml-1 inline size-3.5" aria-hidden="true"><path d="M4.25 6.25 8 10l3.75-3.75"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                          stroke-linejoin="round" /></svg></a>
+                  </li>
+                  <li class="group relative">
+                    <a href="https://dreye.vn/bang-gia-dich-vu"
+                      class="block whitespace-nowrap px-[10px] py-[10px] font-sans text-[14px] font-bold uppercase text-[#1b1b1c] no-underline min-[1025px]:max-[1599px]:px-2 min-[1025px]:max-[1599px]:text-[12px] min-[1025px]:max-[1280px]:text-[10px]">BẢNG GIÁ DỊCH VỤ MỚI NHẤT 2025<svg
+                        viewBox="0 0 16 16" class="ml-1 inline size-3.5" aria-hidden="true"><path d="M4.25 6.25 8 10l3.75-3.75"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                          stroke-linejoin="round" /></svg></a>
+                  </li>
+                  <li class="group relative">
+                    <a href="#"
+                      class="block whitespace-nowrap px-[10px] py-[10px] font-sans text-[14px] font-bold uppercase text-[#1b1b1c] no-underline min-[1025px]:max-[1599px]:px-2 min-[1025px]:max-[1599px]:text-[12px] min-[1025px]:max-[1280px]:text-[10px]">TIN TỨC<svg
+                        viewBox="0 0 16 16" class="ml-1 inline size-3.5" aria-hidden="true"><path d="M4.25 6.25 8 10l3.75-3.75"
+                          fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                          stroke-linejoin="round" /></svg></a>
+                  </li>
+                </ul>
+              </nav>
+
+              <button type="button" data-menu-button aria-expanded="false" aria-controls="dreye-mobile-menu"
+                aria-label="Mở menu" class="border-0 bg-transparent p-0 min-[1025px]:hidden">
+                <img src="/dreye-icon-bars.png" alt="" width="35" height="35" class="w-[25px] min-[768px]:w-[35px]" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://dreye.vn/lien-he"
+          class="hidden h-[89px] w-[170px] shrink-0 flex-col items-center justify-center rounded-[5px] bg-[#16a498] no-underline max-[1500px]:w-[120px] min-[1025px]:flex">
+          <img src="/dreye-icon-calendar.png" alt="Icon Calendar Contact" width="24" height="23" class="mb-[9px]" />
+          <span class="font-sans text-[16px] font-semibold text-[#f9f9fa] max-[1500px]:text-[14px]">ĐẶT LỊCH HẸN</span>
+        </a>
+      </div>
+    </div>
+
+    <div id="dreye-mobile-menu" data-mobile-menu data-open="false" aria-hidden="true"
+      class="fixed inset-0 z-[10000] translate-x-[110%] overflow-y-scroll bg-[rgba(5,35,96,0.99)] p-[15px] pt-[50px] transition-transform duration-300 data-[open=true]:translate-x-0 min-[1025px]:hidden">
+      <button type="button" data-menu-close aria-label="Đóng menu" class="fixed right-[10px] top-[10px] z-[9999] border-0 bg-transparent p-0">
+        <img src="/dreye-icon-close.svg" alt="" width="18" height="18" />
+      </button>
+      <nav aria-label="Điều hướng di động">
+        <ul class="list-none p-0">
+          <li class="border-b border-white/15">
+            <details class="group py-3">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 pr-6 text-[18px] font-semibold leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                <span>VỀ Dr. Eye</span>
+                <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+              </summary>
+              <ul class="mt-2.5 list-none pl-4">
+                <li class="py-2"><a href="https://dreye.vn/ve-chung-toi"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Về Chúng Tôi</a></li>
+                <li class="py-2"><a href="https://dreye.vn/gioi-thieu-ve-bac-si"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Đội Ngũ Bác Sĩ</a></li>
+              </ul>
+            </details>
+          </li>
+          <li class="border-b border-white/15">
+            <details class="group py-3">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 pr-6 text-[18px] font-semibold leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                <span>DẤU HIỆU LÃO HÓA VÙNG MẮT</span>
+                <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+              </summary>
+              <ul class="mt-2.5 list-none pl-4">
+                <li class="py-2"><a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat/lao-hoa-mi-mat-tren"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Lão Hóa Mi Mắt Trên</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat/lao-hoa-mi-mat-duoi"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Lão Hóa Mi Mắt Dưới</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat/mat-2-mi-khong-deu-mat-1-mi-mi-lot"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Mắt 2 Mí Không Đều, Mắt 1 Mí, Mí Lót</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat/cat-mi-bi-hong"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Mí Bị Lỗi Sau Cắt Mí</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat/sup-mi-mat"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Sụp Mí Mắt</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat/cung-chan-may-thap-chay-xe"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Cung Chân Mày Thấp, Chảy Xệ</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat/nep-nhan-quanh-vung-mat"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Nếp Nhăn Quanh Vùng Mắt</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dau-hieu-lao-hoa-vung-mat/quang-tham-mat"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Quầng Thâm Mắt</a></li>
+              </ul>
+            </details>
+          </li>
+          <li class="border-b border-white/15">
+            <details class="group py-3">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 pr-6 text-[18px] font-semibold leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                <span>DỊCH VỤ CHỐNG LÃO HÓA VÙNG MẮT</span>
+                <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+              </summary>
+              <ul class="mt-2.5 list-none pl-4">
+                <li class="py-2">
+                  <details class="group rounded-[5px] bg-white/10 px-0 py-3 pl-4">
+                    <summary
+                      class="flex cursor-pointer list-none items-center justify-between gap-4 pr-4 text-[16px] leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                      <span>Chống Lão Hóa Mi Mắt Trên</span>
+                      <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+                    </summary>
+                    <ul class="mt-3 list-none pl-4">
+                      <li class="py-2"><a href="https://dreye.vn/chong-lao-hoa-mi-mat-tren/nang-treo-cung-chan-may"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Nâng (Treo) Cung Chân Mày</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/chong-lao-hoa-mi-mat-tren/lay-mo-mi-mat"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Lấy Mỡ Mí Mắt</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/giai-phap-mat-2-mi-khong-deu-mat-1-mi-mi-lot/cat-mi-mat"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Cắt Mí Mắt</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/chong-lao-hoa-mi-mat-tren/cay-mo-mi-mat-tren"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Cấy Mỡ Mí Mắt Trên</a></li>
+                    </ul>
+                  </details>
+                </li>
+                <li class="py-2">
+                  <details class="group rounded-[5px] bg-white/10 px-0 py-3 pl-4">
+                    <summary
+                      class="flex cursor-pointer list-none items-center justify-between gap-4 pr-4 text-[16px] leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                      <span>Chống Lão Hóa Mi Mắt Dưới</span>
+                      <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+                    </summary>
+                    <ul class="mt-3 list-none pl-4">
+                      <li class="py-2"><a href="https://dreye.vn/chong-lao-hoa-mi-mat-duoi/cat-mi-duoi"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Cắt Mí Dưới</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/chong-lao-hoa-mi-mat-duoi/dieu-tri-bong-mat"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Điều Trị Bọng Mắt</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/chong-lao-hoa-mi-mat-duoi/xoa-ranh-le-ranh-nuoc-mat"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Xóa Rãnh Lệ (Rãnh Nước Mắt)</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/chong-lao-hoa-mi-mat-duoi/lam-day-hoc-mat-duoi-trung-sau"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Làm Đầy Hốc Mắt Dưới Trũng Sâu</a></li>
+                    </ul>
+                  </details>
+                </li>
+                <li class="py-2">
+                  <details class="group rounded-[5px] bg-white/10 px-0 py-3 pl-4">
+                    <summary
+                      class="flex cursor-pointer list-none items-center justify-between gap-4 pr-4 text-[16px] leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                      <span>Giải Pháp Cho Mắt 2 Mí Không Đều, Mắt 1 Mí, Mí Lót</span>
+                      <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+                    </summary>
+                    <ul class="mt-3 list-none pl-4">
+                      <li class="py-2"><a href="https://dreye.vn/giai-phap-mat-2-mi-khong-deu-mat-1-mi-mi-lot/nhan-mi"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Nhấn Mí</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/giai-phap-mat-2-mi-khong-deu-mat-1-mi-mi-lot/cat-mi-mat-mini"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Cắt Mí Mắt Mini</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/giai-phap-mat-2-mi-khong-deu-mat-1-mi-mi-lot/cat-mi-mat"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Cắt Mí Mắt</a></li>
+                    </ul>
+                  </details>
+                </li>
+                <li class="py-2"><a href="https://dreye.vn/chinh-sua-mi-bi-loi-sau-cat-mi"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Chỉnh Sửa Mí Bị Lỗi Sau Cắt Mí</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dieu-tri-sup-mi"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Điều Trị Sụp Mí</a></li>
+                <li class="py-2">
+                  <details class="group rounded-[5px] bg-white/10 px-0 py-3 pl-4">
+                    <summary
+                      class="flex cursor-pointer list-none items-center justify-between gap-4 pr-4 text-[16px] leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                      <span>Nâng Cung Chân Mày Thấp, Chảy Xệ</span>
+                      <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+                    </summary>
+                    <ul class="mt-3 list-none pl-4">
+                      <li class="py-2"><a href="https://dreye.vn/nang-cung-chan-may-thap-chay-xe/nang-treo-cung-chan-may-bang-chi"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Nâng (Treo) Cung Chân Mày Bằng Chỉ</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/nang-cung-chan-may-thap-chay-xe/nang-treo-cung-chan-may-noi-soi"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Nâng (Treo) Cung Chân Mày Nội Soi</a></li>
+                      <li class="py-2"><a href="https://dreye.vn/nang-cung-chan-may-thap-chay-xe/nang-treo-cung-chan-may-truc-tiep"
+                          class="text-[16px] leading-[1.45] text-[#f9f9fa] no-underline">Nâng (Treo) Cung Chân Mày Trực Tiếp</a></li>
+                    </ul>
+                  </details>
+                </li>
+                <li class="py-2"><a href="https://dreye.vn/xoa-nep-nhan-quanh-vung-mat"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Xóa Nếp Nhăn Quanh Vùng Mắt</a></li>
+                <li class="py-2"><a href="https://dreye.vn/dieu-tri-quang-tham-mat"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Điều Trị Quầng Thâm Mắt</a></li>
+              </ul>
+            </details>
+          </li>
+          <li class="border-b border-white/15">
+            <details class="group py-3">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 pr-6 text-[18px] font-semibold leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                <span>BẢNG GIÁ DỊCH VỤ MỚI NHẤT 2025</span>
+                <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+              </summary>
+              <ul class="mt-2.5 list-none pl-4">
+                <li class="py-2"><a href="https://dreye.vn/bang-gia-dich-vu/gia-chong-lao-hoa-mi-mat-tren"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Bảng Giá Chống Lão Hóa Mi Mắt Trên</a></li>
+                <li class="py-2"><a href="https://dreye.vn/bang-gia-dich-vu/gia-chong-lao-hoa-mi-mat-duoi"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Bảng Giá Chống Lão Hóa Mi Mắt Dưới</a></li>
+                <li class="py-2"><a href="https://dreye.vn/bang-gia-dich-vu/gia-giai-phap-cho-mat-2-mi-khong-deu-mat-1-mi-mi-lot"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Bảng Giá Cho Mắt 2 Mí Không Đều, Mắt 1 Mí, Mí Lót</a></li>
+                <li class="py-2"><a href="https://dreye.vn/bang-gia-dich-vu/gia-chinh-sua-mi-loi"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Bảng Giá Chỉnh Sửa Mí Lỗi</a></li>
+                <li class="py-2"><a href="https://dreye.vn/bang-gia-dich-vu/gia-dieu-tri-sup-mi-mat"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Bảng Giá Điều Trị Sụp Mí Mẳt</a></li>
+                <li class="py-2"><a href="https://dreye.vn/bang-gia-dich-vu/gia-nang-cung-chan-may-thap-chay-xe"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Bảng Giá Nâng Cung Chân Mày Thấp, Chảy Xệ</a></li>
+                <li class="py-2"><a href="https://dreye.vn/bang-gia-dich-vu/gia-xoa-nep-nhan-quanh-vung-mat"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Bảng Giá Xóa Nếp Nhăn Quang Vùng Mắt</a></li>
+                <li class="py-2"><a href="https://dreye.vn/bang-gia-dich-vu/gia-dieu-tri-quang-tham-mat"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Bảng Giá Điều Trị Quầng Thâm Mắt</a></li>
+              </ul>
+            </details>
+          </li>
+          <li class="border-b border-white/15">
+            <details class="group py-3">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 pr-6 text-[18px] font-semibold leading-[1.45] text-[#f9f9fa] [&::-webkit-details-marker]:hidden">
+                <span>TIN TỨC</span>
+                <span class="text-[22px] font-normal transition group-open:rotate-45">+</span>
+              </summary>
+              <ul class="mt-2.5 list-none pl-4">
+                <li class="py-2"><a href="https://dreye.vn/kien-thuc-ve-chong-lao-hoa"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Kiến Thức Về Chống Lão Hóa</a></li>
+                <li class="py-2"><a href="https://dreye.vn/cau-chuyen-khach-hang"
+                    class="text-[17px] font-semibold leading-[1.45] text-[#f9f9fa] no-underline">Câu Chuyện Khách Hàng</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="overflow-hidden bg-white pb-8 pt-0 md:pb-14 xl:pb-24">
+      <div class="w-full border-t border-brand-navy/8 bg-white">
+        <img src="./header-bg.jpg" alt="Hero Dr. Eye" class="w-full object-cover" />
+      </div>
+
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))] pt-8 md:pt-12 xl:pt-16">
+        <section id="experience"
+          class="grid gap-8 xl:grid-cols-[minmax(0,1.12fr)_minmax(0,0.88fr)] xl:items-center xl:gap-16">
+          <div class="max-w-[760px] space-y-6 text-center xl:text-left">
+            <h2
+              class="font-display tracking-[0] mx-auto max-w-[13ch] text-3xl font-extrabold leading-[1.08] text-brand-navy md:text-5xl xl:mx-0 xl:max-w-none xl:text-6xl">
+              <span class="xl:block xl:whitespace-nowrap">Không Gian Trải Nghiệm</span>
+              <span class="xl:block xl:whitespace-nowrap">Dịch Vụ Tại Dr. Eye</span>
+            </h2>
+            <div
+              class="mx-auto max-w-[680px] space-y-4 text-[1.05rem] leading-[1.7] text-brand-ink md:text-[1.28rem] xl:mx-0 xl:text-[1.12rem]">
+              <p>Trung tâm đầu tiên tại Việt Nam chuyên sâu chống lão hóa vùng mắt dành riêng cho phụ nữ trung niên</p>
+              <p>Đội ngũ bác sĩ Dr. Eye có chuyên môn giúp giải quyết tất cả vấn đề lão hóa vùng mắt như: chảy xệ, bọng
+                mỡ mi trên...</p>
+            </div>
+
+            <div class="grid gap-5 pt-1 text-left">
+              <div class="flex items-start gap-4">
+                <span class="grid size-15 shrink-0 place-items-center rounded-full bg-brand-navy text-white md:size-20">
+                  <svg viewBox="0 0 48 48" class="size-8 md:size-9" fill="none" stroke="currentColor"
+                    stroke-width="2.4">
+                    <circle cx="24" cy="24" r="18"></circle>
+                    <path d="M24 15v18M15 24h18"></path>
+                  </svg>
+                </span>
+                <p
+                  class="pt-1 text-[1rem] font-medium leading-[1.65] text-brand-ink md:text-[1.18rem] xl:text-[1.05rem]">
+                  Sở Y tế TP.HCM cấp phép hoạt động số<br />
+                  10298/HCM-GPHĐ
+                </p>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="grid size-15 shrink-0 place-items-center rounded-full bg-brand-navy text-white md:size-20">
+                  <svg viewBox="0 0 48 48" class="size-8 md:size-9" fill="none" stroke="currentColor"
+                    stroke-width="2.2">
+                    <path d="M18 16c0-3.3 2.7-6 6-6s6 2.7 6 6v4H18v-4Z"></path>
+                    <path d="M15 38V26c0-2.2 1.8-4 4-4h10c2.2 0 4 1.8 4 4v12"></path>
+                    <path d="M11 38h26"></path>
+                    <path d="M16 30h16"></path>
+                  </svg>
+                </span>
+                <p
+                  class="pt-1 text-[1rem] font-medium leading-[1.65] text-brand-ink md:text-[1.18rem] xl:text-[1.05rem]">
+                  100% bác sĩ chuyên khoa trực tiếp thăm khám<br />
+                  và phẫu thuật
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="relative mx-auto w-full max-w-[920px] overflow-hidden rounded-[24px] bg-white shadow-[0_20px_60px_rgba(15,47,117,0.09)] xl:ml-auto xl:mr-0 xl:max-w-[820px]">
+            <img src="./extracted/desktop_31_234.png" alt="Không gian trải nghiệm dịch vụ tại Dr. Eye"
+              class="aspect-[749/658] h-full w-full object-cover" />
+            <button type="button" aria-label="Ảnh trước"
+              class="absolute left-4 top-1/2 grid size-12 -translate-y-1/2 place-items-center rounded-full bg-brand-navy/60 text-white md:size-14">
+              <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="m15 18-6-6 6-6"></path>
+              </svg>
+            </button>
+            <button type="button" aria-label="Ảnh tiếp"
+              class="absolute right-4 top-1/2 grid size-12 -translate-y-1/2 place-items-center rounded-full bg-brand-navy/60 text-white md:size-14">
+              <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="m9 18 6-6-6-6"></path>
+              </svg>
+            </button>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section
+      class="relative overflow-hidden bg-[linear-gradient(135deg,#0f2f75_0%,#173f96_58%,#0a245e_100%)] py-14 text-white md:py-20 xl:py-24">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(67,70,255,0.14),transparent_45%)]"></div>
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))] relative grid gap-10 xl:grid-cols-[0.95fr_1.05fr] xl:items-center xl:gap-14">
+        <div class="space-y-6 xl:max-w-[660px]">
+          <h2
+            class="font-display tracking-[0] max-w-[13ch] text-2xl font-extrabold leading-[1.08] text-white md:max-w-[11ch] md:text-4xl xl:max-w-none xl:text-5xl">
+            Dr. Eye – Trung Tâm Đầu Tiên Chuyên Sâu Chống Lão Hoá Vùng Mắt Dành Cho Phụ Nữ Trung Niên
+          </h2>
+          <div
+            class="max-w-[620px] space-y-3 text-[1.02rem] leading-[1.7] text-white/92 md:text-[1.12rem] xl:text-[1.1rem]">
+            <p>Đôi mắt là cửa sổ của tâm hồn – Nơi tình yêu bắt đầu. Vì vậy đừng để những dấu hiệu lão hóa ở đôi mắt
+              khiến chị em trở nên kém sắc, thiếu tự tin.</p>
+            <p>Đến ngay với Dr. Eye – Nơi để phái đẹp lấy lại đôi mắt tươi trẻ, rạng rỡ, tự tin và hạnh phúc hơn!</p>
+          </div>
+
+          <div
+            class="grid overflow-hidden rounded-[14px] bg-white text-center text-brand-navy shadow-[0_24px_48px_rgba(6,28,72,0.22)] md:grid-cols-4">
+            <article class="relative px-4 py-4 md:before:absolute md:before:bottom-3 md:before:left-0 md:before:top-3 md:before:w-px md:before:bg-brand-navy/12 md:first:before:hidden">
+              <p class="font-display tracking-[0] text-[2rem] font-extrabold md:text-[2.3rem]">10+</p>
+              <p class="text-[12px] font-bold leading-[1.35] text-brand-navy/92">Năm kinh nghiệm chống lão hoá</p>
+            </article>
+            <article class="relative px-4 py-4 md:before:absolute md:before:bottom-3 md:before:left-0 md:before:top-3 md:before:w-px md:before:bg-brand-navy/12">
+              <p class="font-display tracking-[0] text-[2rem] font-extrabold md:text-[2.3rem]">15+</p>
+              <p class="text-[12px] font-bold leading-[1.35] text-brand-navy/92">Dịch vụ tận tâm chuẩn y khoa</p>
+            </article>
+            <article class="relative px-4 py-4 md:before:absolute md:before:bottom-3 md:before:left-0 md:before:top-3 md:before:w-px md:before:bg-brand-navy/12">
+              <p class="font-display tracking-[0] text-[2rem] font-extrabold md:text-[2.3rem]">100%</p>
+              <p class="text-[12px] font-bold leading-[1.35] text-brand-navy/92">Bác sĩ chuyên khoa có chuyên môn cao</p>
+            </article>
+            <article class="relative px-4 py-4 md:before:absolute md:before:bottom-3 md:before:left-0 md:before:top-3 md:before:w-px md:before:bg-brand-navy/12">
+              <p class="font-display tracking-[0] text-[2rem] font-extrabold md:text-[2.3rem]">1000+</p>
+              <p class="text-[12px] font-bold leading-[1.35] text-brand-navy/92">Khách hàng tin tưởng sử dụng dịch vụ</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="grid gap-3 self-center md:grid-cols-[1.02fr_0.98fr] md:grid-rows-2">
+          <figure class="overflow-hidden rounded-[22px] border-[4px] border-white shadow-2xl md:row-span-2">
+            <img src="./extracted/desktop_14_126.png" alt="Bác sĩ thăm khám" class="h-full w-full object-cover" />
+          </figure>
+          <figure class="overflow-hidden rounded-[22px] border-[4px] border-white shadow-2xl">
+            <img src="./extracted/desktop_30_96.png" alt="Không gian phòng khám" class="h-full w-full object-cover" />
+          </figure>
+          <figure class="overflow-hidden rounded-[22px] border-[4px] border-white shadow-2xl">
+            <img src="./extracted/desktop_22_180.png" alt="Khách hàng được tư vấn" class="h-full w-full object-cover" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="reason" class="bg-white py-[clamp(64px,9vw,120px)]">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+
+        <div class="mx-auto max-w-[980px] text-center">
+          <h2 class="font-display tracking-[0] text-2xl font-extrabold leading-[1.15] text-brand-navy md:text-4xl xl:text-5xl">
+            Vì Sao Cung Chân Mày Sụp<br/>Khiến Gương Mặt Trông Già Hơn?
+          </h2>
+        </div>
+
+        <div class="mt-12 grid gap-8 xl:grid-cols-[1.02fr_0.98fr] xl:items-center">
+          <figure class="relative aspect-square overflow-hidden rounded-[28px] bg-[#f7f4ef] shadow-[0_26px_60px_rgba(15,47,117,0.1)]">
+            <img src="./extracted/desktop_36_284.png" alt="Vì sao cung chân mày sụp" class="h-full w-full object-cover" />
+            <div
+              class="absolute left-5 top-5 inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-white/92 px-4 py-2 text-[0.92rem] font-bold text-brand-navy shadow-[0_12px_28px_rgba(15,47,117,0.14)]">
+              <svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              <span class="whitespace-nowrap">Tuổi 35+</span>
+            </div>
+          </figure>
+
+          <div class="space-y-6 p-1 md:p-2 xl:p-3">
+            <p class="text-[1.08rem] font-semibold leading-[1.75] text-brand-navy md:text-[1.2rem]">Khi bước qua tuổi 35, vùng da quanh mắt bắt đầu lão hóa nhanh chóng:</p>
+
+            <ol class="grid gap-3">
+              <li class="flex items-center gap-4 rounded-[22px] border border-brand-navy/8 bg-white px-4 py-4 shadow-[0_14px_35px_rgba(15,47,117,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(15,47,117,0.1)]">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full bg-brand-navy text-[0.95rem] font-extrabold text-white">01</span>
+                <span class="text-[1rem] font-semibold leading-[1.6] text-brand-ink md:text-[1.08rem]">Cung chân mày bị sụp xuống</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-[22px] border border-brand-navy/8 bg-white px-4 py-4 shadow-[0_14px_35px_rgba(15,47,117,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(15,47,117,0.1)]">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full bg-brand-navy text-[0.95rem] font-extrabold text-white">02</span>
+                <span class="text-[1rem] font-semibold leading-[1.6] text-brand-ink md:text-[1.08rem]">Da dư vùng mí trên ngày càng nhiều</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-[22px] border border-brand-navy/8 bg-white px-4 py-4 shadow-[0_14px_35px_rgba(15,47,117,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(15,47,117,0.1)]">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full bg-brand-navy text-[0.95rem] font-extrabold text-white">03</span>
+                <span class="text-[1rem] font-semibold leading-[1.6] text-brand-ink md:text-[1.08rem]">Ánh mắt trông mệt mỏi và thiếu sức sống</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-[22px] border border-brand-navy/8 bg-white px-4 py-4 shadow-[0_14px_35px_rgba(15,47,117,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(15,47,117,0.1)]">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full bg-brand-navy text-[0.95rem] font-extrabold text-white">04</span>
+                <span class="text-[1rem] font-semibold leading-[1.6] text-brand-ink md:text-[1.08rem]">Trang điểm khó che được dấu hiệu tuổi tác</span>
+              </li>
+            </ol>
+
+            <div class="grid gap-2 rounded-[24px] bg-brand-navy px-6 py-5 text-white shadow-[0_22px_48px_rgba(15,47,117,0.18)] md:grid-cols-[auto_1fr] md:items-end">
+              <span class="font-display tracking-[0] text-[3rem] font-extrabold leading-none md:text-[4rem]">5–10</span>
+              <span class="max-w-[22ch] text-[1rem] font-semibold leading-[1.55] text-white/90 md:text-[1.08rem]">tuổi già hơn so với tuổi thật chỉ vì cung chân mày sụp</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 grid gap-8 xl:grid-cols-[0.98fr_1.02fr] xl:items-center">
+          <div class="space-y-3 p-1 md:p-2 xl:order-1 xl:p-3">
+            <p class="text-[1.08rem] font-semibold leading-[1.75] text-brand-navy md:text-[1.2rem]">Nghệ sĩ – Diễn viên Phương Dung</p>
+            <p class="text-[1rem] leading-[1.7] text-brand-ink md:text-[1.08rem]">Sau 3 tuần Nâng cung chân mày tại Dr. Eye</p>
+
+            <ol class="grid gap-3">
+              <li class="flex items-center gap-4 rounded-[22px] border border-brand-navy/8 bg-white px-4 py-4 shadow-[0_14px_35px_rgba(15,47,117,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(15,47,117,0.1)]">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full bg-brand-gold text-[0.95rem] font-extrabold text-brand-navy">01</span>
+                <span class="text-[1rem] font-semibold leading-[1.6] text-brand-ink md:text-[1.08rem]">Loại bỏ da dư vùng mí trên</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-[22px] border border-brand-navy/8 bg-white px-4 py-4 shadow-[0_14px_35px_rgba(15,47,117,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(15,47,117,0.1)]">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full bg-brand-gold text-[0.95rem] font-extrabold text-brand-navy">02</span>
+                <span class="text-[1rem] font-semibold leading-[1.6] text-brand-ink md:text-[1.08rem]">Tái lập đường cung mày trẻ trung</span>
+              </li>
+              <li class="flex items-center gap-4 rounded-[22px] border border-brand-navy/8 bg-white px-4 py-4 shadow-[0_14px_35px_rgba(15,47,117,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(15,47,117,0.1)]">
+                <span class="grid size-12 shrink-0 place-items-center rounded-full bg-brand-gold text-[0.95rem] font-extrabold text-brand-navy">03</span>
+                <span class="text-[1rem] font-semibold leading-[1.6] text-brand-ink md:text-[1.08rem]">Giúp đôi mắt sáng và thần thái hơn</span>
+              </li>
+            </ol>
+
+            <div class="grid gap-2 rounded-[24px] bg-brand-gold px-6 py-5 text-brand-navy shadow-[0_18px_42px_rgba(255,210,125,0.32)] md:grid-cols-[auto_1fr] md:items-end">
+              <span class="font-display tracking-[0] text-[3rem] font-extrabold leading-none md:text-[4rem]">3</span>
+              <span class="max-w-[22ch] text-[1rem] font-semibold leading-[1.55] md:text-[1.08rem]">tuần để lấy lại đôi mắt trẻ trung, rạng rỡ và đầy thần thái</span>
+            </div>
+          </div>
+
+          <figure class="relative aspect-square overflow-hidden rounded-[28px] bg-[#f7f4ef] shadow-[0_26px_60px_rgba(15,47,117,0.1)] xl:order-2">
+            <img src="./extracted/desktop_29_230.png" alt="Diễn viên Phương Dung sau 3 tuần tại Dr. Eye" class="h-full w-full object-cover" />
+            <div
+              class="absolute left-5 top-5 inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-white/92 px-4 py-2 text-[0.92rem] font-bold text-brand-navy shadow-[0_12px_28px_rgba(15,47,117,0.14)]">
+              <svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span class="whitespace-nowrap">Ca lâm sàng thực tế</span>
+            </div>
+          </figure>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="pricing" class="bg-[linear-gradient(180deg,#fff7ea_0%,#fff3df_100%)] py-14 md:py-20 xl:py-24">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+        <div
+          class="mx-auto max-w-[1480px] rounded-[24px] bg-brand-navy px-5 py-8 text-center text-white shadow-[0_24px_60px_rgba(15,47,117,0.15)] md:px-10 md:py-10">
+          <h2 class="font-display tracking-[0] text-3xl font-extrabold leading-[1.18] md:text-5xl xl:text-6xl">
+            Chi Phí Dịch Vụ<br />
+            Nâng Cung Chân Mày Thấp, Chảy Xệ
+          </h2>
+        </div>
+
+        <figure
+          class="mt-[-10px] overflow-hidden rounded-[0_0_20px_20px] border border-brand-navy/8 bg-white shadow-[0_20px_60px_rgba(15,47,117,0.08)]">
+          <img src="./extracted/desktop_04_338.png" alt="Bảng giá dịch vụ nâng cung chân mày thấp, chảy xệ"
+            class="w-full min-w-[760px]" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="doctors" class="bg-white py-[15px] md:py-[35px] xl:py-[65px]">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+        <div class="mx-auto max-w-[825px] text-center font-sans text-base leading-6 text-[#1b1b1c] md:text-lg">
+          <h2
+            class="font-display text-3xl font-bold leading-[1.454] text-[#1b1b1c] md:text-4xl xl:text-5xl">
+            Đội Ngũ Bác Sĩ Dr. Eye
+          </h2>
+          <p class="mx-auto mt-3">
+            100% bác sĩ tại Dr. Eye có đầy đủ năng lực chuyên môn, giàu kinh nghiệm và đam mê nét đẹp hoàn hảo, mang đến
+            cho khách hàng dịch vụ điều trị chống lão hóa vùng mắt chuyên sâu và toàn diện.
+          </p>
+        </div>
+
+        <div class="mx-auto mt-7 grid max-w-[1180px] gap-6 md:grid-cols-2">
+          <article class="overflow-hidden rounded-[24px_100px] border border-[#ffe5be] bg-white xl:rounded-[24px_136px]">
+            <div>
+              <a href="https://dreye.vn/bac-si/nguyen-thi-ly-na" class="block">
+                <img src="/doctors/bs-nguyen-thi-ly-na.png" alt="BS CKII Nguyễn Thị Ly Na"
+                  class="h-auto w-full rounded-[24px_100px] xl:rounded-[24px_136px]" />
+              </a>
+            </div>
+            <div class="px-5 pb-[50px] pt-6 md:pl-[50px] md:pr-[30px] md:pt-6">
+              <h3 class="font-display text-xl font-bold text-[#052360] md:text-2xl">
+                <a href="https://dreye.vn/bac-si/nguyen-thi-ly-na" class="text-[#052360] no-underline">BS CKII Nguyễn Thị Ly Na</a>
+              </h3>
+              <p class="mt-2 font-sans text-base leading-[1.609] text-[#1b1b1c] md:text-lg">
+                Bác sĩ Ly Na có 10 năm kinh nghiệm phẫu thuật tạo hình vùng mắt và khuôn mặt, tốt nghiệp Đại học Y Dược…
+              </p>
+              <a href="https://dreye.vn/bac-si/nguyen-thi-ly-na"
+                class="mt-6 inline-flex items-center justify-center rounded-full border border-[#052360] px-5 py-2.5 font-sans text-sm font-semibold leading-5 text-[#052360] no-underline xl:text-base">
+                XEM THÊM
+              </a>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-[24px_100px] border border-[#ffe5be] bg-white xl:rounded-[24px_136px]">
+            <div>
+              <a href="https://dreye.vn/bac-si/bs-vo-khanh-linh" class="block">
+                <img src="/doctors/bs-vo-khanh-linh.webp" alt="BS CKI Võ Khánh Linh"
+                  class="h-auto w-full rounded-[24px_100px] xl:rounded-[24px_136px]" />
+              </a>
+            </div>
+            <div class="px-5 pb-[50px] pt-6 md:pl-[50px] md:pr-[30px] md:pt-6">
+              <h3 class="font-display text-xl font-bold text-[#052360] md:text-2xl">
+                <a href="https://dreye.vn/bac-si/bs-vo-khanh-linh" class="text-[#052360] no-underline">BS CKI Võ Khánh Linh</a>
+              </h3>
+              <p class="mt-2 font-sans text-base leading-[1.609] text-[#1b1b1c] md:text-lg">
+                Bác sĩ Linh có hơn 7 năm kinh nghiệm phẫu thuật thẩm mỹ vùng mắt. Tốt nghiệp Đại học Y Dược Huế và đào…
+              </p>
+              <a href="https://dreye.vn/bac-si/bs-vo-khanh-linh"
+                class="mt-6 inline-flex items-center justify-center rounded-full border border-[#052360] px-5 py-2.5 font-sans text-sm font-semibold leading-5 text-[#052360] no-underline xl:text-base">
+                XEM THÊM
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="py-[clamp(64px,9vw,120px)] bg-white">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+        <div class="mx-auto max-w-[1100px] text-center">
+          <h2
+            class="font-display tracking-[0] text-3xl font-extrabold leading-[1.18] text-brand-navy md:text-5xl xl:text-6xl">
+            Những Lý Do Nên Lựa Chọn<br />
+            Nâng Cung Chân Mày Tại Dr. Eye
+          </h2>
+        </div>
+
+        <div class="mx-auto mt-10 max-w-[1520px] space-y-4">
+          <article
+            class="grid gap-5 rounded-[14px] bg-brand-navy px-6 py-6 text-white md:grid-cols-[72px_1fr] md:items-start md:px-8 md:py-4">
+            <div class="grid place-items-center pt-1 md:place-items-start">
+              <img src="/reasons/reason-expertise.svg" alt="" class="h-auto w-[42px] md:w-[52px]" />
+            </div>
+            <p
+              class="text-[1.05rem] leading-[1.65] md:text-[1.1rem]">
+              Bằng kinh nghiệm lâu năm cùng sự tận tâm với nghề, các bác sĩ tại Dr. Eye xây dựng kế hoạch điều trị cá
+              nhân hoá và chủ động lựa chọn phương pháp nâng cung mày và can thiệp tối thiểu - đảm bảo hiệu quả tối đa.
+              Qua đó, giúp khách hàng có khuôn mặt trẻ trung rạng rỡ với cung chân mày chuẩn tỉ lệ vàng.
+            </p>
+          </article>
+
+          <article
+            class="grid gap-5 rounded-[14px] bg-brand-sky px-6 py-5 text-brand-navy md:grid-cols-[1fr_72px] md:items-center md:px-8 md:py-6">
+            <p
+              class="text-[1.05rem] font-semibold leading-[1.6] md:text-[1.1rem]">
+              Khách hàng thấy được kết quả trước khi thực hiện nâng cung chân mày.</p>
+            <div class="grid place-items-center justify-self-center md:justify-self-end">
+              <img src="/reasons/reason-preview.svg" alt="" class="h-auto w-[52px] md:w-[60px]" />
+            </div>
+          </article>
+
+          <article class="grid gap-5 rounded-[14px] bg-brand-navy px-6 py-6 text-white md:grid-cols-[72px_1fr] md:items-start md:px-8 md:py-5">
+            <div class="grid place-items-center pt-12 md:place-items-start">
+              <img src="/reasons/reason-technique.svg" alt="" class="h-auto w-[56px] md:w-[68px]" />
+            </div>
+            <div class="space-y-3">
+              <p class="text-[1.05rem] font-semibold leading-[1.6] md:text-[1.1rem]">
+                Kỹ thuật nâng cung chân mày đảm bảo mang lại kết quả hoàn mỹ với các tiêu chí:
+              </p>
+              <div class="space-y-1 text-[1.02rem] leading-[1.6] md:text-[1.08rem]">
+                <p>- <strong>Không để lại sẹo</strong> với thiết kế đường mổ tinh tế, rất mảnh ở ngay sát bờ dưới lông mi với đường khâu dấu chỉ và chỉ siêu nhỏ.</p>
+                <p>- <strong>Hạn chế sưng</strong> tối đa nhờ thao tác, kỹ thuật nhẹ nhàng kết hợp công nghệ Plasma sau thủ thuật giúp nhanh lành thương.</p>
+                <p>- <strong>Hạn chế đau</strong> nhờ kỹ thuật vô cảm bôi tê trước khi tiêm tê, với lượng thuốc tê rất ít giúp khách hàng cảm nhận cảm giác đau không đáng kể. Đồng thời tuyệt đối không đau trong quá trình phẫu thuật.</p>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="grid gap-5 rounded-[14px] bg-brand-sky px-6 py-5 text-brand-navy md:grid-cols-[1fr_72px] md:items-start md:px-8 md:py-4">
+            <div class="space-y-3">
+              <p class="text-[1.05rem] font-semibold leading-[1.6] md:text-[1.1rem]">Kỹ thuật nâng cung chân mày đảm bảo mang lại kết quả hoàn mỹ với các tiêu chí:</p>
+              <div class="space-y-1 text-[1.02rem] leading-[1.6] md:text-[1.08rem]">
+                <p>- Có thể đặt giờ phẫu thuật theo yêu cầu (trước 24 giờ). Miễn phí kiểm tra sức khỏe, xét nghiệm trước mổ.</p>
+                <p>- Nhận gói thuốc biệt dược sau dịch vụ (kháng sinh, kháng viêm, giảm sưng nề), tặng túi chườm mắt chuyên dụng.</p>
+                <p>- Phòng nghỉ dưỡng trước và sau phẫu thuật.</p>
+                <p>- Tái khám và nhận phiếu tặng dịch vụ chăm sóc da vùng mắt chuyên sâu giúp thẩm mỹ toàn diện và duy trì kết quả lâu hơn.</p>
+              </div>
+            </div>
+            <div class="grid place-items-center justify-self-center pt-2 md:place-items-start md:justify-self-end">
+              <img src="/reasons/reason-care.svg" alt="" class="h-auto w-[58px] md:w-[72px]" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[linear-gradient(180deg,#fff7ea_0%,#fff3df_100%)] py-14 md:py-20 xl:py-24">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+        <div class="mx-auto max-w-[920px] text-center">
+          <h2
+            class="font-display tracking-[0] text-3xl font-extrabold leading-[1.16] text-brand-navy md:text-5xl xl:text-6xl">
+            Quy Trình<br />
+            Thực Hiện Đạt Chuẩn Y Khoa
+          </h2>
+        </div>
+
+        <div class="mx-auto mt-10 grid max-w-[1320px] gap-7 xl:grid-cols-2 xl:gap-x-12 xl:gap-y-8">
+          <article
+            class="relative rounded-[14px] bg-gradient-to-r from-brand-navy to-brand-navy-2 px-6 py-7 text-white md:px-8 xl:ml-20">
+            <div
+              class="absolute left-0 top-1/2 grid h-[92px] w-[92px] -translate-x-[22%] -translate-y-1/2 place-items-center rounded-[8px] border-[3px] border-brand-navy bg-white text-brand-navy shadow-[0_10px_24px_rgba(15,47,117,0.08)] md:h-[112px] md:w-[112px]">
+              <svg viewBox="0 0 48 48" class="size-12 md:size-14" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 24s7-10 20-10 20 10 20 10-7 10-20 10S4 24 4 24Z"></path>
+                <circle cx="24" cy="24" r="6"></circle>
+                <path d="m9 39 7-7"></path>
+                <path d="M14 34 8 28"></path>
+              </svg>
+            </div>
+            <div class="mx-auto flex max-w-[360px] flex-col items-center text-center">
+              <span
+                class="rounded-full bg-white px-5 py-1.5 text-[1.2rem] font-extrabold text-brand-navy md:text-[1.35rem]"><span
+                  class="mr-2 inline-block size-3 rounded-full bg-brand-gold md:size-4"></span>Bước 1</span>
+              <p class="mt-5 text-[1.18rem] leading-[1.45] md:text-[1.48rem]">Khám tổng thể vùng mắt, tư vấn phương pháp
+                phù hợp</p>
+            </div>
+          </article>
+          <article
+            class="relative rounded-[14px] bg-gradient-to-r from-brand-navy to-brand-navy-2 px-6 py-7 text-white md:px-8 xl:mr-20">
+            <div
+              class="absolute right-0 top-1/2 grid h-[92px] w-[92px] translate-x-[22%] -translate-y-1/2 place-items-center rounded-[8px] border-[3px] border-brand-navy bg-white text-brand-navy shadow-[0_10px_24px_rgba(15,47,117,0.08)] md:h-[112px] md:w-[112px]">
+              <svg viewBox="0 0 48 48" class="size-12 md:size-14" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8h16v32H16z"></path>
+                <path d="M20 16h8M20 22h8M20 28h8"></path>
+                <path d="M22 12h4"></path>
+                <rect x="21" y="19" width="6" height="6" rx="1"></rect>
+              </svg>
+            </div>
+            <div class="mx-auto flex max-w-[420px] flex-col items-center text-center">
+              <span
+                class="rounded-full bg-white px-5 py-1.5 text-[1.2rem] font-extrabold text-brand-navy md:text-[1.35rem]"><span
+                  class="mr-2 inline-block size-3 rounded-full bg-brand-gold md:size-4"></span>Bước 2</span>
+              <p class="mt-5 text-[1.18rem] leading-[1.45] md:text-[1.48rem]">Giải thích, thực hiện thử để khách hàng
+                hình dung kết quả sau điều trị</p>
+            </div>
+          </article>
+          <article
+            class="relative rounded-[14px] bg-gradient-to-r from-brand-navy to-brand-navy-2 px-6 py-7 text-white md:px-8 xl:ml-20">
+            <div
+              class="absolute left-0 top-1/2 grid h-[92px] w-[92px] -translate-x-[22%] -translate-y-1/2 place-items-center rounded-[8px] border-[3px] border-brand-navy bg-white text-brand-navy shadow-[0_10px_24px_rgba(15,47,117,0.08)] md:h-[112px] md:w-[112px]">
+              <svg viewBox="0 0 48 48" class="size-12 md:size-14" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 10h20v28H14z"></path>
+                <path d="M20 16h8M20 22h8M20 28h8"></path>
+                <path d="m12 34 4 4M36 10l4 4"></path>
+              </svg>
+            </div>
+            <div class="mx-auto flex max-w-[320px] flex-col items-center text-center">
+              <span
+                class="rounded-full bg-white px-5 py-1.5 text-[1.2rem] font-extrabold text-brand-navy md:text-[1.35rem]"><span
+                  class="mr-2 inline-block size-3 rounded-full bg-brand-gold md:size-4"></span>Bước 3</span>
+              <p class="mt-5 text-[1.18rem] leading-[1.45] md:text-[1.48rem]">Kiểm tra sức khỏe và xét nghiệm</p>
+            </div>
+          </article>
+          <article
+            class="relative rounded-[14px] bg-gradient-to-r from-brand-navy to-brand-navy-2 px-6 py-7 text-white md:px-8 xl:mr-20">
+            <div
+              class="absolute right-0 top-1/2 grid h-[92px] w-[92px] translate-x-[22%] -translate-y-1/2 place-items-center rounded-[8px] border-[3px] border-brand-navy bg-white text-brand-navy shadow-[0_10px_24px_rgba(15,47,117,0.08)] md:h-[112px] md:w-[112px]">
+              <svg viewBox="0 0 48 48" class="size-12 md:size-14" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 34h28V14H10z"></path>
+                <path d="M16 28V20M24 28V18M32 28v-6"></path>
+                <path d="M12 12h24"></path>
+                <path d="M14 16h10"></path>
+              </svg>
+            </div>
+            <div class="mx-auto flex max-w-[350px] flex-col items-center text-center">
+              <span
+                class="rounded-full bg-white px-5 py-1.5 text-[1.2rem] font-extrabold text-brand-navy md:text-[1.35rem]"><span
+                  class="mr-2 inline-block size-3 rounded-full bg-brand-gold md:size-4"></span>Bước 4</span>
+              <p class="mt-5 text-[1.18rem] leading-[1.45] md:text-[1.48rem]">Đo vẽ kỹ lưỡng theo phương pháp điều trị
+                đã chọn</p>
+            </div>
+          </article>
+          <article
+            class="relative rounded-[14px] bg-gradient-to-r from-brand-navy to-brand-navy-2 px-6 py-7 text-white md:px-8 xl:ml-20">
+            <div
+              class="absolute left-0 top-1/2 grid h-[92px] w-[92px] -translate-x-[22%] -translate-y-1/2 place-items-center rounded-[8px] border-[3px] border-brand-navy bg-white text-brand-navy shadow-[0_10px_24px_rgba(15,47,117,0.08)] md:h-[112px] md:w-[112px]">
+              <svg viewBox="0 0 48 48" class="size-12 md:size-14" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 32 30 14"></path>
+                <path d="M20 10 38 28"></path>
+                <path d="M8 40s6-8 10-8"></path>
+              </svg>
+            </div>
+            <div class="mx-auto flex max-w-[320px] flex-col items-center text-center">
+              <span
+                class="rounded-full bg-white px-5 py-1.5 text-[1.2rem] font-extrabold text-brand-navy md:text-[1.35rem]"><span
+                  class="mr-2 inline-block size-3 rounded-full bg-brand-gold md:size-4"></span>Bước 5</span>
+              <p class="mt-5 text-[1.18rem] leading-[1.45] md:text-[1.48rem]">Sát khuẩn và gây tê tại chỗ vùng mắt</p>
+            </div>
+          </article>
+          <article
+            class="relative rounded-[14px] bg-gradient-to-r from-brand-navy to-brand-navy-2 px-6 py-7 text-white md:px-8 xl:mr-20">
+            <div
+              class="absolute right-0 top-1/2 grid h-[92px] w-[92px] translate-x-[22%] -translate-y-1/2 place-items-center rounded-[8px] border-[3px] border-brand-navy bg-white text-brand-navy shadow-[0_10px_24px_rgba(15,47,117,0.08)] md:h-[112px] md:w-[112px]">
+              <svg viewBox="0 0 48 48" class="size-12 md:size-14" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="20" cy="16" r="6"></circle>
+                <path d="M12 38c2-8 6-12 12-12"></path>
+                <path d="M30 26c4 0 8 3 10 8"></path>
+                <circle cx="34" cy="28" r="6"></circle>
+              </svg>
+            </div>
+            <div class="mx-auto flex max-w-[320px] flex-col items-center text-center">
+              <span
+                class="rounded-full bg-white px-5 py-1.5 text-[1.2rem] font-extrabold text-brand-navy md:text-[1.35rem]"><span
+                  class="mr-2 inline-block size-3 rounded-full bg-brand-gold md:size-4"></span>Bước 6</span>
+              <p class="mt-5 text-[1.18rem] leading-[1.45] md:text-[1.48rem]">Bác sĩ tiến hành phẫu thuật</p>
+            </div>
+          </article>
+          <article
+            class="relative rounded-[14px] bg-gradient-to-r from-brand-navy to-brand-navy-2 px-6 py-7 text-white md:px-8 xl:col-span-2 xl:mx-auto xl:w-[42%]">
+            <div
+              class="absolute left-0 top-1/2 grid h-[92px] w-[92px] -translate-x-[22%] -translate-y-1/2 place-items-center rounded-[8px] border-[3px] border-brand-navy bg-white text-brand-navy shadow-[0_10px_24px_rgba(15,47,117,0.08)] md:h-[112px] md:w-[112px]">
+              <svg viewBox="0 0 48 48" class="size-12 md:size-14" fill="none" stroke="currentColor" stroke-width="1.9"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 24s7-10 20-10 20 10 20 10-7 10-20 10S4 24 4 24Z"></path>
+                <circle cx="24" cy="24" r="6"></circle>
+              </svg>
+            </div>
+            <div class="mx-auto flex max-w-[320px] flex-col items-center text-center">
+              <span
+                class="rounded-full bg-white px-5 py-1.5 text-[1.2rem] font-extrabold text-brand-navy md:text-[1.35rem]"><span
+                  class="mr-2 inline-block size-3 rounded-full bg-brand-gold md:size-4"></span>Bước 7</span>
+              <p class="mt-5 text-[1.18rem] leading-[1.45] md:text-[1.48rem]">Chăm sóc và tái khám sau phẫu thuật</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-10 flex justify-center">
+          <a href="#consult"
+            class="inline-flex items-center rounded-full bg-brand-navy px-7 py-3 text-[1.15rem] font-extrabold text-white shadow-lg">
+            <span class="mr-3 grid size-7 place-items-center rounded-full bg-white text-brand-navy">
+              <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2.4">
+                <path d="M12 5v14M5 12h14"></path>
+              </svg>
+            </span>
+            ĐẶT LỊCH NGAY
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#eaf2ff] pb-14 pt-6 md:pb-20 xl:pb-24">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+        <div
+          class="mx-auto -mt-4 max-w-[1120px] rounded-[22px] bg-white px-6 py-6 text-center shadow-[0_16px_40px_rgba(15,47,117,0.08)] md:px-10 md:py-7">
+          <h2
+            class="font-display tracking-[0] text-3xl font-extrabold leading-[1.2] text-brand-navy md:text-5xl xl:text-6xl">
+            5 Lợi Ích Dr. Eye Cam Kết<br />
+            Mang Lại Cho Khách Hàng
+          </h2>
+        </div>
+
+        <div class="mx-auto mt-8 grid max-w-[1520px] gap-4 xl:grid-cols-2">
+          <article
+            class="rounded-[14px] border-2 border-brand-navy/70 bg-white px-4 py-4 md:grid md:grid-cols-[112px_1fr] md:items-center md:gap-4">
+            <img src="./extracted/desktop_22_180.png" alt="Tư vấn trung thực"
+              class="mx-auto mb-4 size-[92px] rounded-full border-2 border-brand-navy object-cover md:mb-0 md:size-[108px]" />
+            <div>
+              <h3 class="text-[1.18rem] font-extrabold text-brand-navy md:text-[1.45rem]">1/ Tư vấn trung thực, có căn
+                cứ khoa học</h3>
+              <p class="mt-2 text-[1rem] leading-[1.7] text-brand-navy/90 md:text-[1.06rem]">Dr. Eye cam kết tư vấn
+                trung thực dựa trên nghiên cứu khoa học mới nhất trên thế giới về lão hóa vùng mắt.</p>
+            </div>
+          </article>
+          <article
+            class="rounded-[14px] border-2 border-brand-navy/70 bg-white px-4 py-4 md:grid md:grid-cols-[1fr_112px] md:items-center md:gap-4">
+            <div class="order-2 md:order-1">
+              <h3 class="text-[1.18rem] font-extrabold text-brand-navy md:text-[1.45rem]">2/ Cá nhân hóa liệu trình điều
+                trị</h3>
+              <p class="mt-2 text-[1rem] leading-[1.7] text-brand-navy/90 md:text-[1.06rem]">Dựa vào mong muốn của bạn,
+                Bác sĩ Dr. Eye sẽ lập kế hoạch điều trị mang đến đôi mắt đẹp hài hòa với gương mặt. Đặc biệt, bạn sẽ
+                được xem và hình dung rõ ràng kết quả trước điều trị.</p>
+            </div>
+            <img src="./extracted/desktop_33_246.png" alt="Cá nhân hóa liệu trình"
+              class="order-1 mx-auto mb-4 size-[92px] rounded-full border-2 border-brand-navy object-cover md:order-2 md:mb-0 md:size-[108px]" />
+          </article>
+          <article
+            class="rounded-[14px] border-2 border-brand-navy/70 bg-white px-4 py-4 md:grid md:grid-cols-[112px_1fr] md:items-center md:gap-4">
+            <img src="./extracted/desktop_14_126.png" alt="Điều trị chuyên sâu và toàn diện vùng mắt"
+              class="mx-auto mb-4 size-[92px] rounded-full border-2 border-brand-navy object-cover md:mb-0 md:size-[108px]" />
+            <div>
+              <h3 class="text-[1.18rem] font-extrabold text-brand-navy md:text-[1.45rem]">3/ Điều trị chuyên sâu và toàn
+                diện vùng mắt</h3>
+              <p class="mt-2 text-[1rem] leading-[1.7] text-brand-navy/90 md:text-[1.06rem]">Tại Dr. Eye, bạn sẽ được
+                điều trị bởi 100% Bác sĩ có chứng chỉ hành nghề, kinh nghiệm thẩm mỹ vùng mắt trên 5 năm, giải quyết
+                toàn diện vấn đề lão hóa vùng mắt.</p>
+            </div>
+          </article>
+          <article
+            class="rounded-[14px] border-2 border-brand-navy/70 bg-white px-4 py-4 md:grid md:grid-cols-[1fr_112px] md:items-center md:gap-4">
+            <div class="order-2 md:order-1">
+              <h3 class="text-[1.18rem] font-extrabold text-brand-navy md:text-[1.45rem]">4/ Can thiệp tối thiểu, an
+                toàn tối đa</h3>
+              <p class="mt-2 text-[1rem] leading-[1.7] text-brand-navy/90 md:text-[1.06rem]">Bác sĩ Dr. Eye liên tục
+                nâng cao tay nghề, cập nhật công nghệ mới nhất và lựa chọn phương pháp can thiệp tối thiểu, ưu tiên sự
+                an toàn của bạn lên trên hết.</p>
+            </div>
+            <img src="./extracted/desktop_18_116.png" alt="Can thiệp tối thiểu, an toàn tối đa"
+              class="order-1 mx-auto mb-4 size-[92px] rounded-full border-2 border-brand-navy object-cover md:order-2 md:mb-0 md:size-[108px]" />
+          </article>
+          <article
+            class="rounded-[14px] border-2 border-brand-navy/70 bg-white px-4 py-4 md:col-span-2 md:mx-auto md:grid md:max-w-[780px] md:grid-cols-[112px_1fr] md:items-center md:gap-4">
+            <img src="./extracted/desktop_31_234.png" alt="Dịch vụ thẩm mỹ khoa học, đạt chuẩn 5 sao"
+              class="mx-auto mb-4 size-[92px] rounded-full border-2 border-brand-navy object-cover md:mb-0 md:size-[108px]" />
+            <div>
+              <h3 class="text-[1.18rem] font-extrabold text-brand-navy md:text-[1.45rem]">5/ Dịch vụ thẩm mỹ khoa học,
+                đạt chuẩn 5 sao</h3>
+              <p class="mt-2 text-[1rem] leading-[1.7] text-brand-navy/90 md:text-[1.06rem]">* Quy trình kiểm soát nhiễm
+                khuẩn nghiêm ngặt, trang thiết bị phẫu thuật chính hãng.<br />* Dịch vụ chăm sóc khách hàng chu đáo, ân
+                cần, luôn đồng hành cùng bạn 24/7.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[linear-gradient(180deg,#eff5ff_0%,#f8fbff_100%)] py-14 md:py-20 xl:py-24">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+        <div class="grid gap-8 xl:grid-cols-[1.1fr_0.9fr] xl:items-center">
+          <div class="grid gap-4 md:grid-cols-2">
+            <figure class="overflow-hidden rounded-[20px] bg-white shadow-[0_18px_50px_rgba(15,47,117,0.08)]">
+              <img src="./extracted/desktop_10_36.png" alt="Trước và sau điều trị của Phương Dung"
+                class="h-full w-full object-cover" />
+            </figure>
+            <figure class="relative overflow-hidden rounded-[20px] bg-white shadow-[0_18px_50px_rgba(15,47,117,0.08)]">
+              <img src="./extracted/desktop_29_230.png" alt="Video testimonial của Phương Dung"
+                class="h-full w-full object-cover" />
+              <span class="absolute inset-0 grid place-items-center">
+                <span class="grid size-16 place-items-center rounded-full bg-brand-navy text-white shadow-xl">
+                  <svg viewBox="0 0 24 24" class="ml-1 size-7" fill="currentColor">
+                    <path d="m8 5 11 7-11 7V5Z"></path>
+                  </svg>
+                </span>
+              </span>
+            </figure>
+          </div>
+
+          <div class="space-y-4">
+            <p class="text-[1.15rem] font-extrabold text-brand-navy md:text-[1.3rem]">Nghệ sĩ - Diễn viên Phương Dung
+              (62 tuổi)</p>
+            <p class="text-[1rem] font-extrabold uppercase tracking-[0.04em] text-brand-navy md:text-[1.05rem]">NÂNG
+              CUNG CHÂN MÀY - ĐƯỜNG DƯỚI CHÂN MÀY</p>
+            <blockquote
+              class="border-l-4 border-brand-gold pl-4 text-[1.05rem] leading-[1.8] text-brand-navy md:text-[1.12rem]">
+              “ Cả quá trình làm không đau nha. Sau 6 ngày cắt chỉ là Dung đi diễn rồi, hiện tại sau 3 tuần Dung khi đi
+              quay bạn bè đồng nghiệp không ai nhận ra Dung đã làm gì mà chỉ thấy trẻ đẹp hơn trước thôi - rất tự nhiên
+              ”
+            </blockquote>
+            <a href="#consult"
+              class="inline-flex rounded-full bg-brand-gold px-5 py-2.5 text-[1rem] font-extrabold text-brand-navy">Xem
+              thêm</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="consult" class="py-[clamp(64px,9vw,120px)] bg-white">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+        <div class="grid gap-8 xl:grid-cols-[1fr_1.04fr] xl:items-center">
+          <figure class="overflow-hidden rounded-[24px] bg-brand-cream shadow-[0_18px_50px_rgba(15,47,117,0.08)]">
+            <img src="./extracted/desktop_28_222.png" alt="Bác sĩ Dr. Eye" class="h-full w-full object-cover" />
+          </figure>
+
+          <div
+            class="rounded-[24px] bg-brand-navy px-5 py-6 text-white shadow-[0_22px_50px_rgba(15,47,117,0.15)] md:px-8 md:py-8">
+            <div class="grid gap-4">
+              <p class="text-[1rem] leading-[1.8] md:text-[1.06rem]">
+                Đừng ngần ngại liên hệ với Dr. Eye khi chị em gặp các vấn đề lão hóa da vùng mắt. Bằng kinh nghiệm thực
+                tiễn dày dặn cùng sự tâm huyết, chúng tôi sẵn sàng chia sẻ, tư vấn và giải đáp tất cả thắc mắc của khách
+                hàng.
+              </p>
+              <h2 class="font-display tracking-[0] text-3xl font-extrabold leading-[1.1] md:text-5xl">Đăng Ký Tư Vấn</h2>
+            </div>
+
+            <form class="mt-6 grid gap-4">
+              <div class="grid gap-4 md:grid-cols-2">
+                <label class="grid gap-2">
+                  <span class="sr-only">Nhập Họ và tên</span>
+                  <input type="text" placeholder="Nhập Họ và tên*"
+                    class="rounded-none border border-white/50 bg-transparent px-4 py-3 text-[15px] text-white outline-hidden placeholder:text-white/70" />
+                </label>
+                <label class="grid gap-2">
+                  <span class="sr-only">Số điện thoại của bạn</span>
+                  <input type="tel" placeholder="Số điện thoại của bạn*"
+                    class="rounded-none border border-white/50 bg-transparent px-4 py-3 text-[15px] text-white outline-hidden placeholder:text-white/70" />
+                </label>
+              </div>
+              <label class="grid gap-2">
+                <span class="sr-only">Nhập dịch vụ bạn cần tư vấn</span>
+                <textarea rows="3" placeholder="Nhập dịch vụ bạn cần tư vấn: Cắt mí mắt, điều trị sụp mi,... *"
+                  class="rounded-none border border-white/50 bg-transparent px-4 py-3 text-[15px] text-white outline-hidden placeholder:text-white/70"></textarea>
+              </label>
+              <label class="grid gap-2">
+                <span class="sr-only">Thời gian tư vấn phù hợp</span>
+                <input type="text" placeholder="Thời gian tư vấn phù hợp*"
+                  class="rounded-none border border-white/50 bg-transparent px-4 py-3 text-[15px] text-white outline-hidden placeholder:text-white/70" />
+              </label>
+              <button type="submit"
+                class="mt-1 inline-flex justify-center bg-[#ffbf44] px-4 py-3 text-[1rem] font-extrabold text-brand-navy">
+                GỬI THÔNG TIN
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-[clamp(64px,9vw,120px)] bg-white">
+      <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+        <div class="mx-auto max-w-[940px]">
+          <h2 class="font-display tracking-[0] text-center text-3xl font-extrabold text-[#232323] md:text-5xl">Các Câu Hỏi
+            Thường Gặp</h2>
+
+          <div class="mt-10 grid gap-4">
+            <details class="group overflow-hidden rounded-[28px] bg-white shadow-[0_20px_60px_rgba(15,47,117,0.08)]">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-[1rem] font-extrabold text-[#232323] md:text-[1.06rem] [&::-webkit-details-marker]:hidden">
+                <span>1. Chi phí treo chân mày trực tiếp bao nhiêu tiền?</span>
+                <span class="text-[1.6rem] text-brand-navy transition group-open:rotate-45">+</span>
+              </summary>
+            </details>
+            <details class="group overflow-hidden rounded-[28px] bg-white shadow-[0_20px_60px_rgba(15,47,117,0.08)]">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-[1rem] font-extrabold text-[#232323] md:text-[1.06rem] [&::-webkit-details-marker]:hidden">
+                <span>2. Nâng cung chân mày bằng chỉ giá bao nhiêu?</span>
+                <span class="text-[1.6rem] text-brand-navy transition group-open:rotate-45">+</span>
+              </summary>
+            </details>
+            <details class="group overflow-hidden rounded-[28px] bg-white shadow-[0_20px_60px_rgba(15,47,117,0.08)]">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-[1rem] font-extrabold text-[#232323] md:text-[1.06rem] [&::-webkit-details-marker]:hidden">
+                <span>3. Yếu tố nào ảnh hưởng đến chi phí nâng cung chân mày nội soi?</span>
+                <span class="text-[1.6rem] text-brand-navy transition group-open:rotate-45">+</span>
+              </summary>
+            </details>
+            <details class="group overflow-hidden rounded-[28px] bg-white shadow-[0_20px_60px_rgba(15,47,117,0.08)]">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-[1rem] font-extrabold text-[#232323] md:text-[1.06rem] [&::-webkit-details-marker]:hidden">
+                <span>4. Tôi có thể thanh toán các chi phí dịch vụ nâng cung chân mày thấp, chảy xệ bằng thẻ tín dụng
+                  không?</span>
+                <span class="text-[1.6rem] text-brand-navy transition group-open:rotate-45">+</span>
+              </summary>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-brand-cream pt-14 md:pt-20">
+    <div class="mx-auto w-[min(1526px,calc(100vw-32px))]">
+      <div class="grid gap-10 pb-10 xl:grid-cols-[1.05fr_0.85fr_0.95fr]">
+        <section>
+          <img src="./extracted/desktop_03_342.png" alt="Dr. Eye" class="w-[112px]" />
+          <h2
+            class="font-display tracking-[0] mt-5 max-w-[16ch] text-3xl font-extrabold leading-[1.18] text-brand-navy md:text-4xl">
+            Trung Tâm Chuyên Sâu Chống Lão Hoá Vùng Mắt Dành Cho Phụ Nữ Trung Niên
+          </h2>
+          <p class="mt-4 max-w-[520px] text-[1rem] leading-[1.8] text-brand-ink md:text-[1.06rem]">
+            Nơi hội tụ đội ngũ bác sĩ hàng đầu, giỏi chuyên môn giàu kinh nghiệm, điều trị tất cả các vấn đề lão hóa da
+            vùng mắt, giúp phái đẹp tìm lại đôi mắt rạng ngời, tự tin như lúc trẻ.
+          </p>
+          <div class="mt-5 flex items-center gap-2">
+            <a href="#" aria-label="Facebook"
+              class="grid size-9 place-items-center rounded bg-[#1977f3] text-white font-extrabold">f</a>
+            <a href="#" aria-label="YouTube"
+              class="grid size-9 place-items-center rounded bg-[#ff2a21] text-white font-extrabold">▶</a>
+            <a href="#" aria-label="TikTok"
+              class="grid size-9 place-items-center rounded bg-black text-white font-extrabold">♪</a>
+            <a href="#" aria-label="Instagram"
+              class="grid size-9 place-items-center rounded bg-gradient-to-br from-[#8942d8] via-[#ff7255] to-[#ffd250] text-white font-extrabold">◎</a>
+          </div>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <img src="./extracted/desktop_06_388.png" alt="DMCA Protected" class="h-8 w-auto" />
+            <img src="./extracted/desktop_08_396.png" alt="Compliant badge" class="h-8 w-auto" />
+          </div>
+        </section>
+
+        <section>
+          <h3
+            class="font-display tracking-[0] flex items-center gap-2 text-[1.7rem] font-extrabold text-brand-navy md:text-[2rem]">
+            <span>
+              <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 21s6-5.5 6-11a6 6 0 1 0-12 0c0 5.5 6 11 6 11Z"></path>
+                <circle cx="12" cy="10" r="2"></circle>
+              </svg>
+            </span>
+            Địa chỉ cơ sở
+          </h3>
+          <p class="mt-3 max-w-[440px] text-[1rem] font-semibold leading-[1.8] text-brand-ink">
+            07 Nguyễn Cơ Thạch (Khu đô thị Sala), Phường An Khánh, Thủ Đức, Thành phố Hồ Chí Minh
+          </p>
+          <figure class="mt-4 overflow-hidden rounded-[12px] shadow-[0_18px_40px_rgba(15,47,117,0.08)]">
+            <img src="./extracted/desktop_35_260.png" alt="Open in Map" class="w-full object-cover" />
+          </figure>
+        </section>
+
+        <section>
+          <h3 class="font-display tracking-[0] text-[1.7rem] font-extrabold text-brand-navy md:text-[2rem]">Liên hệ với Dr. Eye
+          </h3>
+          <div class="mt-4 grid gap-2 text-[1rem] text-brand-ink">
+            <a href="#">Trang liên hệ</a>
+            <a href="#">Trang chính sách bảo mật</a>
+          </div>
+          <a href="tel:0899099799"
+            class="mt-6 inline-flex items-center gap-3 rounded-full bg-brand-navy px-4 py-3 text-white shadow-lg">
+            <span class="grid size-11 place-items-center rounded-full bg-brand-gold text-brand-navy">
+              <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.63 2.6a2 2 0 0 1-.45 2.11L8 9.94a16 16 0 0 0 6.06 6.06l1.5-1.24a2 2 0 0 1 2.11-.45c.83.3 1.7.51 2.6.63A2 2 0 0 1 22 16.92Z">
+                </path>
+              </svg>
+            </span>
+            <span>
+              <span class="block text-[12px] font-semibold tracking-[0.16em] text-white/75">GỌI ĐIỆN TƯ VẤN</span>
+              <span class="block text-[1.8rem] font-extrabold">0899 099 799</span>
+            </span>
+          </a>
+          <figure class="mt-6 overflow-hidden rounded-[12px] shadow-[0_18px_40px_rgba(15,47,117,0.08)]">
+            <img src="./extracted/desktop_07_392.png" alt="Fanpage Dr. Eye" class="w-full object-cover" />
+          </figure>
+        </section>
+      </div>
+
+      <div
+        class="border-t border-brand-navy/10 pb-28 pt-6 text-center text-[0.92rem] leading-[1.8] text-brand-ink md:pb-10">
+        <p>© Copyright 2024 Dr. Eye. All rights reserved.</p>
+        <p>Giấy chứng nhận đăng ký doanh nghiệp số: 0318167321 do Sở Kế hoạch và đầu tư thành phố Hồ Chí Minh cấp ngày
+          17/11/2023</p>
+        <p>Giấy phép hoạt động khám bệnh, chữa bệnh số: 10298/HCM-GPHĐ do Sở Y tế Thành phố Hồ Chí Minh cấp ngày
+          13/3/2024</p>
+        <p class="mx-auto mt-1 max-w-[1280px]">Các thông tin được Dr. Eye chia sẻ nhằm mục đích tham khảo, tra cứu,
+          không thay thế cho việc chẩn đoán hoặc điều trị y khoa. Khuyến nghị Quý khách hàng nên thăm khám để được bác
+          sĩ chẩn đoán, tư vấn phương pháp phù hợp.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fixed bottom-0 left-0 right-0 z-50 grid grid-cols-3 border-t border-brand-navy/10 bg-white xl:hidden">
+    <a href="#" class="grid place-items-center gap-1 py-3 text-[11px] font-bold text-brand-navy">
+      <span class="grid size-9 place-items-center rounded-full bg-brand-navy text-white">
+        <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+      </span>
+      CHAT ZALO
+    </a>
+    <a href="#consult" class="grid place-items-center gap-1 py-3 text-[11px] font-bold text-brand-navy">
+      <span class="grid size-9 place-items-center rounded-full bg-brand-navy text-white">
+        <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12h14"></path>
+        </svg>
+      </span>
+      ĐẶT LỊCH HẸN
+    </a>
+    <a href="tel:0899099799" class="grid place-items-center gap-1 py-3 text-[11px] font-bold text-[#239a32]">
+      <span class="grid size-9 place-items-center rounded-full bg-[#27b43a] text-white">
+        <svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.63 2.6a2 2 0 0 1-.45 2.11L8 9.94a16 16 0 0 0 6.06 6.06l1.5-1.24a2 2 0 0 1 2.11-.45c.83.3 1.7.51 2.6.63A2 2 0 0 1 22 16.92Z">
+          </path>
+        </svg>
+      </span>
+      GỌI ĐIỆN TƯ VẤN
+    </a>
+  </div>
+</body>
+
+</html>
