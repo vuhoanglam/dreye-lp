@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "Open Sans Custom";
-  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/OpenSans-Regular.ttf") format("truetype");
+  src: url("/fonts/OpenSans-Regular.ttf") format("truetype");
   font-display: swap;
   font-style: normal;
   font-weight: 400;
@@ -10,7 +10,7 @@
 
 @font-face {
   font-family: "Open Sans Custom";
-  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/OpenSans-Semibold.ttf") format("truetype");
+  src: url("/fonts/OpenSans-Semibold.ttf") format("truetype");
   font-display: swap;
   font-style: normal;
   font-weight: 600;
@@ -18,7 +18,7 @@
 
 @font-face {
   font-family: "Open Sans Custom";
-  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/OpenSans-Bold.ttf") format("truetype");
+  src: url("/fonts/OpenSans-Bold.ttf") format("truetype");
   font-display: swap;
   font-style: normal;
   font-weight: 700;
@@ -26,7 +26,7 @@
 
 @font-face {
   font-family: "Montserrat Custom";
-  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/Montserrat-Medium.ttf") format("truetype");
+  src: url("/fonts/Montserrat-Medium.ttf") format("truetype");
   font-display: swap;
   font-style: normal;
   font-weight: 500;
@@ -34,7 +34,7 @@
 
 @font-face {
   font-family: "Montserrat Custom";
-  src: url("https://dreye.vn/wp-content/themes/fptheme/assets/fonts/Montserrat-Bold.ttf") format("truetype");
+  src: url("/fonts/Montserrat-Bold.ttf") format("truetype");
   font-display: swap;
   font-style: normal;
   font-weight: 800;
